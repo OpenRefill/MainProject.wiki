@@ -1,20 +1,10 @@
-## Research
+## Research 
 - Links to Smartfill, TRANSFORM / Enviu / Bopinc / Refill Realities 
 
-## OpenRefill Media
-- Add press release
-- Other media on their website
+## Knowledge
+- [Reusable packaging business models](https://www.ellenmacarthurfoundation.org/reusable-packaging-business-models) (Refer to the **Refill On The Go** business model.)
 
-## Reuse / Refill Revolution
-
-### Papers
-
-### Articles
-
-### Talks
-
-### Books
-
-### Conferences
-
-### Platforms
+## Further Reading
+- [Smartfill News](https://smartfill.store/news/)
+- Talks
+- Books
