@@ -1,19 +1,20 @@
-# Smartfill Research
+## Research
+- Links to Smartfill, TRANSFORM / Enviu / Bopinc / Refill Realities 
 
-# TRANSFORM / Enviu / Bopinc / Refill Realities 
+## OpenRefill Media
+- Add press release
+- Other media on their website
 
-# OpenRefill Media
+## Reuse / Refill Revolution
 
-# Papers
+### Papers
 
-# Articles
+### Articles
 
-# Talks
+### Talks
 
-# Books
+### Books
 
-# Conferences
+### Conferences
 
-# Platforms
-
-# Refill Revolution
+### Platforms
