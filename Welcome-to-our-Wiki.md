@@ -5,4 +5,4 @@
 - Learnings from real-world deployments in informal and low-income markets.
 - Insights and templates for the business side of things. 
 
-For now, gain more insight by heading to the **Research** page to read up on all things refill, our mission and developments in the space. 
+For now, head to the **Research** page to read up on all things refill, our mission and developments in the space. 
