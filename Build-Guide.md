@@ -1,10 +1,9 @@
-# Build Guide
-## Architecture Overview
+# Architecture Overview
 The nomenclature, aka part names, are defined in the overview document. Included in this document are flow diagrams describing how parts relate to each other. Please see this first.
 
-## Contribution Requests (Roadmap and Known Issues)
+# Contribution Requests (Roadmap and Known Issues)
 
-### Key Decisions and Specifications
+## Key Decisions and Specifications
 These specifications will guide the following. They include:
 - number of dispensers per cabinet
 - user interface (screen, buttons, trigger)
@@ -15,7 +14,7 @@ These specifications will guide the following. They include:
 - hopper type/container/bottle
 - target cabinet size
 
-### Mechanics and Electro-Mechanics
+## Mechanics and Electro-Mechanics
 - load-cell: the current loadcell orientation is wrong, and needs to be corrected. 
 - single chassis, ease of access: the current chassis design need to be redone to:
   - improve access
@@ -26,7 +25,7 @@ These specifications will guide the following. They include:
 - flow sensor: consider/research flow sensor options
 - replace current trigger design with more robust mechanical design
 
-### Electronics (PCB)
+## Electronics (PCB)
 - integrate 3 ESP microcontrollers into a single microcontroller
 - replace resistor "bridge" design for buttons and trigger with e.g. IO expander
 - integrate ICs onto main PCB (excluding loadcell modules)
@@ -38,15 +37,15 @@ These specifications will guide the following. They include:
 - flow sensor(s) integration
 
 
-### Firmware
+## Firmware
 - drop dependency on Azure IOT-hub, replace with MQTT comms to own light-weight solution
 - integrate 3 ESP firmware programs into the single controller
 - set language
 - establish comms interface protocol to cloud
   
 
-### Cloud and Reporting
+## Cloud and Reporting
 - custom light-weight dispenser interface,
 
-### Auxiliary Components 
+## Auxiliary Components 
 - replace Bluetooth printer with e.g. a serial printer
