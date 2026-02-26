@@ -35,6 +35,10 @@ These specifications will guide the following. They include:
 - add RTC
 - (UI) use 3 (min, med, large) buttons instead of 4
 - flow sensor(s) integration
+- (power) fix power supply: 
+ - better power input socket/plug  
+ - remove need for buck/boost
+ - select better power supply
 
 
 ## Firmware
