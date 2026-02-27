@@ -14,6 +14,9 @@ These specifications will guide the following. They include:
 - hopper type/container/bottle
 - target cabinet size
 
+## Documentation 
+- convert CAD models to open-source CAD
+
 ## Mechanics and Electro-Mechanics
 - load-cell: the current loadcell orientation is wrong, and needs to be corrected. 
 - single chassis, ease of access: the current chassis design need to be redone to:
