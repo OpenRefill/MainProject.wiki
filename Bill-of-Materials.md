@@ -2,7 +2,9 @@
 
 # Bill of Materials
 
-Components, excluding custom mechanical parts
+The original dispenser BOM is available in the repository here: [Dispenser Final BOM](https://github.com/OpenRefill/MainProject/blob/main/Hardware%20Designs/Dispenser%20Final%20BOM.xlsx)
+
+Components, excluding custom mechanical parts.
 
 | Name                                                                 | Use                                           | QTY needed for 1 dispenser | Alibaba Link                                                                                                                                                                                                 |
 |----------------------------------------------------------------------|-----------------------------------------------|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
