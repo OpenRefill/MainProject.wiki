@@ -1,5 +1,5 @@
-Overtime we'll develop dedicated insights and templates to help you build your business model.  
+Our good friends at [Refill Realities](https://www.refillrealities.com/) have shared practical learnings to help design, adopt, and scale refill models in low-income markets. 
 
-For now, our good friends at [Refill Realities](https://www.refillrealities.com/) have developed playbooks that help you build a proper refill model. Please visit their [website](https://www.refillrealities.com/) to download the released playbooks. 
+Download their detailed and insightful [playbooks](https://www.refillrealities.com/#playbooks) to gain the foundational knowledge required to successfully design, launch and scale your business model. 
 
-If you are interested in developing our business guide please contact us at hello@openrefill.com.
+Overtime we'll develop additional dedicated insights and templates to help you build your business model.  
