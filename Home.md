@@ -1,1 +1,1 @@
-Welcome to the MainProject wiki!
+Welcome to the OpenRefill's wiki!
