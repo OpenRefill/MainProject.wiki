@@ -1,2 +1,0 @@
-# Architecture Overview
-The nomenclature, aka part names, are defined in the overview document. Included in this document are flow diagrams describing how parts relate to each other. Please see this [document](https://github.com/OpenRefill/MainProject/blob/9237066839ccbf7be72853ddbf0ce1ef58b90344/Hardware%20Designs/OpenRefill%20Urefill%20Architecture.pdf) first.
