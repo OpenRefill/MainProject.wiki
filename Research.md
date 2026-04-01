@@ -6,5 +6,8 @@
 - We highly recommended their playbooks as a starting point for anyone looking to understand the logistics, operational, and business model dimensions of deploying a refill service. 
 - Download their detailed and insightful [playbooks](https://www.refillrealities.com/#playbooks) to gain the foundational knowledge required to successfully design, launch and scale your business model.
 
-## Media
+## OpenRefill Media
 - https://www.bizcommunity.com/article/smartfill-open-sources-refill-technology-to-accelerate-reuse-across-global-south-markets-844523a
+
+## Sachet Waste Crisis
+- https://www.no-burn.org/resources/sachet-economy-big-problems-in-small-packets/
